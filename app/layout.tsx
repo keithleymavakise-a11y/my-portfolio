@@ -38,7 +38,7 @@ export default function RootLayout({
 
         {/* FOOTER */}
         <footer className="border-t border-gray-800 py-8 text-center text-sm text-gray-500">
-          <p>© {new Date().getFullYear()} V8 Leben. Built with Next.js & AWS.</p>
+         <p>© 2026 V8. Built with Next.js & AWS.</p>
         </footer>
       </body>
     </html>
