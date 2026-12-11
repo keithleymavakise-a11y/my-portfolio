@@ -20,5 +20,12 @@ export const projects: Project[] = [
     description: "A future project where I will build a scalable API deployed using containerization and managed cloud services.",
     techStack: ["Node.js", "Express", "Docker", "AWS ECS"],
     status: "Planned",
+  },
+  {
+    id: "Big Project",
+    title: "My Next Big Project",
+    Description: "...",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "AWS"],
+    status: "Planned",
   }
 ];
