@@ -24,7 +24,7 @@ export const projects: Project[] = [
   {
     id: "Big Project",
     title: "My Next Big Project",
-    Description: "...",
+    description: "...",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "AWS"],
     status: "Planned",
   }
